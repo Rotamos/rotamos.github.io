@@ -1,0 +1,3 @@
+Contact: mailto:equipo@rotamos.es
+Expires: 2027-06-24T18:11:17Z
+Preferred-Languages: es, en
